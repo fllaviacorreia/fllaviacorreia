@@ -1,10 +1,11 @@
 ## Hi there 👋
 
 
-<!--
+[![CoderCard for @fllaviacorreia](https://coderlegion.com/codercard/fllaviacorreia.svg)](https://coderlegion.com/user/fllaviacorreia?ref=7038&utm_source=codercard&utm_medium=embed)
+
+
 **fllaviacorreia/fllaviacorreia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-[![CoderCard for @fllaviacorreia](https://coderlegion.com/codercard/fllaviacorreia.svg)](https://coderlegion.com/user/fllaviacorreia?ref=7038&utm_source=codercard&utm_medium=embed)
 
 Here are some ideas to get you started:
 
@@ -16,4 +17,3 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
